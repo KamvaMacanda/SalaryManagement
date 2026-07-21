@@ -49,6 +49,7 @@ namespace SalaryManagement.Models
         public ICollection<AuditLog> AuditLogs { get; set; } 
 
         public ICollection<Salary> SalarySlips { get; set; } 
+        public ICollection<Deductions> Deductions { get; set; }
 
     }
 }
