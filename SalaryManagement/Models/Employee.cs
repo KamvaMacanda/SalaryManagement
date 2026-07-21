@@ -10,7 +10,7 @@ namespace SalaryManagement.Models
 
   
 
-        public string FirstName { get; set; } 
+        public string Name { get; set; } 
        
         public string LastName { get; set; }
 
@@ -40,11 +40,15 @@ namespace SalaryManagement.Models
         public Position? Position { get; set; }
 
 
-        //list  
+        //lists 
+        public ICollection<Attendance> Attendances { get; set; }
 
- 
+        public ICollection<LeaveRequest> LeaveRequests { get; set; }
+        public ICollection<Payroll> Payrolls { get; set; }
+        public ICollection<Benefit> Benefits { get; set; }
+        public ICollection<AuditLog> AuditLogs { get; set; } 
 
-
+        public ICollection<Salary> SalarySlips { get; set; } 
 
     }
 }
