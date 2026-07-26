@@ -15,7 +15,7 @@ namespace SalaryManagement.Models
         public string Action { get; set; } 
        
 
-        public string EnityName { get; set; } 
+        public string EntityName { get; set; } 
 
         public int RecordID { get; set; } 
 

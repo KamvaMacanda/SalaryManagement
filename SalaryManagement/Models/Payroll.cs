@@ -18,7 +18,7 @@ namespace SalaryManagement.Models
 
         public int TotalSalary { get; set; } 
 
-        public decimal Tax { get; set; }  
+        public int Tax { get; set; }  
 
 
 

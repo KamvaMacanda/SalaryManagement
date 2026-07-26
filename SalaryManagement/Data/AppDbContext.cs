@@ -26,7 +26,10 @@ namespace SalaryManagement.Data
         
         public DbSet<Payroll> Payrolls { get; set; }
 
-      
 
+        protected override void OnModelCreating(ModelBuilder builder)
+        {
+            base.OnModelCreating(builder);
+        }
     }
 }
